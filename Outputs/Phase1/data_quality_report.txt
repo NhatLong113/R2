@@ -1,0 +1,103 @@
+=================================================================
+  DATA QUALITY REPORT — Phase 1 NPU Campaign Analysis
+  Generated : 2026-05-21 19:27:24
+=================================================================
+
+  [SUMMARY STATS]
+    total_txn: 301,107
+    total_success: 272,740
+    success_rate_pct: 90.58
+    unique_users_txn: 33,664
+    total_gmv: 57,002,109,646.00
+    total_discount: 2,091,819,638.00
+    discount_rate_pct: 3.67
+
+  [TRANSACTION_INFO]
+    dup_transID: 0
+    dup_transID_count: 0
+    null_per_column:
+      platform: {'count': 767, 'pct': 0.25}
+      deviceID: {'count': 28547, 'pct': 9.48}
+      promotion_type: {'count': 187240, 'pct': 62.18}
+    amount_nonnumeric: 0
+    amount_negative: 0
+    amount_zero: 0
+    userChargeAmount_nonnumeric: 0
+    userChargeAmount_negative: 0
+    userChargeAmount_zero: 1,019
+    discountAmount_nonnumeric: 0
+    discountAmount_negative: 0
+    discountAmount_zero: 184,008
+    transStatus_distribution:
+      1: 272,740
+      -217: 19,643
+      -332: 4,557
+      -333: 1,946
+      -68: 574
+      -352: 364
+      -54: 326
+      -348: 234
+      -268: 213
+      -63: 134
+      -357: 88
+      -344: 69
+      -244: 44
+      -354: 43
+      -200: 26
+      -92: 21
+      -239: 18
+      -119: 15
+      -16: 14
+      -87: 12
+      -309: 7
+      -17: 4
+      -998: 4
+      -59: 3
+      -1343: 2
+      -148: 2
+      -267: 1
+      0: 1
+      -308: 1
+      -117: 1
+    campaignID_null: 0
+    campaignID_organic: 187,240
+    campaignID_has_camp: 113,867
+    reqDate_parse_fail: 0
+
+  [USER_INFO]
+    dup_userID: 0
+    null_per_column:
+    gender_distribution:
+      male: 13,311
+      female: 12,691
+      unknown: 7,684
+    date_parse_fail: 0
+
+  [MERCHANT_INFO]
+    dup_appID: 0
+    null_per_col:
+
+  [CROSS-TABLE CONSISTENCY]
+    users_in_txn_not_in_user_info: 0
+    users_in_both: 33,664
+    apps_in_txn_not_in_merchant: 0
+    apps_in_both: 748
+
+  [AFTER CLEANING]
+    txn_rows: 301,107
+    user_rows: 33,686
+    merch_rows: 748
+    txn_cols: ['transID', 'userID', 'sof', 'platform', 'appID', 'deviceID', 'userIP', 'reqDate', 'amount', 'userChargeAmount', 'discountAmount', 'transStatus', 'campaignID', 'promotion_type', 'is_success', 'has_campaign', 'req_year', 'req_month', 'req_yearmonth', 'req_hour']
+
+=================================================================
+  DANH SACH FILE OUTPUT
+=================================================================
+  cleaned_txn.csv                               70,304,569 bytes
+  cleaned_user.csv                              2,069,663 bytes
+  cleaned_merch.csv                               41,351 bytes
+  eda_amount_discount_dist.png                    93,085 bytes
+  eda_platform_sof_status.png                    122,276 bytes
+  eda_monthly_trend.png                          116,096 bytes
+  eda_campaign_user_age.png                      103,995 bytes
+  eda_gender_nullheatmap.png                     124,564 bytes
+=================================================================

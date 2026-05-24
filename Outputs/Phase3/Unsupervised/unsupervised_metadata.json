@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-05-21T23:14:58.132751",
+  "n_users": 8000,
+  "n_features_input": 14,
+  "pca_components": 12,
+  "pca_variance_explained": 0.9667472878756184,
+  "kmeans": {
+    "k": 2,
+    "silhouette": 0.3632,
+    "davies_bouldin": 1.0104,
+    "calinski_harabasz": 4787.37,
+    "cluster_labels": {
+      "0": "Discount-Hunter",
+      "1": "Mid-tier Cluster 1"
+    },
+    "cluster_sizes": {
+      "0": 5919,
+      "1": 2081
+    }
+  },
+  "agglomerative": {
+    "k": 2,
+    "silhouette": 0.3553
+  },
+  "dbscan": {
+    "eps": 0.108,
+    "min_samples": 5,
+    "n_clusters": 58,
+    "n_noise": 756
+  },
+  "anomaly": {
+    "method": "IsolationForest",
+    "contamination": 0.05,
+    "n_anomalies": 400
+  }
+}

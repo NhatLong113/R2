@@ -1,0 +1,40 @@
+============================================================
+ML PHASE 2 — UNSUPERVISED LEARNING REPORT
+Generated: 2026-05-21 23:14
+============================================================
+
+Dataset        : 8,000 users × 14 features
+PCA components : 12  (96.7% variance)
+
+--- K-Means ---
+  Best K        : 2
+  Silhouette    : 0.3632
+  Davies-Bouldin: 1.0104
+  Calinski-H    : 4787.37
+
+  Cluster Labels:
+    [0] Discount-Hunter  — 5,919 users (74.0%)
+    [1] Mid-tier Cluster 1  — 2,081 users (26.0%)
+
+--- Agglomerative (Ward) ---
+  K=2, Silhouette: 0.3553
+
+--- DBSCAN ---
+  eps=0.108, min_samples=5
+  Clusters: 58, Noise points: 756 (9.4%)
+
+--- Anomaly Detection (IsolationForest) ---
+  Contamination: 5%
+  Anomalies flagged: 400 (5.0%)
+
+--- Output Files ---
+  user_clusters.csv, cluster_profiles.csv
+  X_pca.npy, X_pca2.npy, X_tsne.npy
+  km_labels.npy, agg_labels.npy
+  unsupervised_metadata.json
+  pca_variance.png, kmeans_optimal_k.png, kmeans_clusters.png
+  dbscan_kdist.png, dbscan_clusters.png
+  hierarchical_dendrogram.png, hierarchical_clusters.png
+  tsne_visualization.png, cluster_radar.png,
+  cluster_heatmap.png, anomaly_detection.png
+============================================================

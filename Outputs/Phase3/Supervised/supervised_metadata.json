@@ -1,0 +1,62 @@
+{
+  "phase": 3,
+  "generated_at": "2026-05-21T22:52:57.528916",
+  "n_samples": 5000,
+  "n_features": 28,
+  "use_synthetic": true,
+  "feature_cols": [
+    "frequency",
+    "avg_monthly_txn",
+    "R_score",
+    "F_score",
+    "M_score",
+    "log_monetary",
+    "log_avg_amount",
+    "std_amount",
+    "discount_sensitivity",
+    "avg_discount_rate",
+    "merchant_diversity",
+    "pct_peak_hour",
+    "pct_evening",
+    "pct_weekend",
+    "success_rate",
+    "pct_platform1",
+    "pct_platform3",
+    "pct_sof2",
+    "pct_sof3",
+    "log_first_amount",
+    "first_discount_rate",
+    "log_days_to_first_txn",
+    "acq_promo_type_enc",
+    "first_platform_enc",
+    "first_sof_enc",
+    "first_merchant_cat_enc",
+    "log_account_age_days",
+    "gender_enc"
+  ],
+  "churn": {
+    "best_model": "LogisticRegression",
+    "auc": 0.9891,
+    "accuracy": 0.958,
+    "f1": 0.9584
+  },
+  "campaign": {
+    "best_model": "RandomForest",
+    "auc": 0.6885,
+    "accuracy": 0.658,
+    "f1": 0.6509,
+    "positive_rate": 0.4248
+  },
+  "segment": {
+    "best_model": "GradientBoosting",
+    "n_classes": 4,
+    "accuracy": 0.897,
+    "f1": 0.8972
+  },
+  "ltv": {
+    "best_model": "Ridge",
+    "r2": 1.0,
+    "rmse": 0.0011,
+    "mae": 0.0009
+  }
+}
